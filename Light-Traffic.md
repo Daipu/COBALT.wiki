@@ -15,7 +15,7 @@
 
 
 ### CoDel Queue length graph
-<img src="lightTP.png" width="500" height="300"> 
+<img src="codelQ_1.png" width="500" height="300"> 
 
 
 ### CoDel throughput graph
