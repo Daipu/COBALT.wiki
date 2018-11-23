@@ -13,3 +13,19 @@
 ### Throughput graph
 <img src="lightTP.png" width="500" height="300"> 
 
+
+### CoDel Queue length graph
+<img src="lightTP.png" width="500" height="300"> 
+
+
+### CoDel throughput graph
+<img src="lightcodel.png" width="500" height="300"> 
+
+
+### PIE Queue length graph
+<img src="PieQ_1.png" width="500" height="300"> 
+
+
+### PIE throughput graph
+<img src="PIE-TP.png" width="500" height="300"> 
+
