@@ -5,27 +5,27 @@
 ![](light.png)
 
 
-### Queue length graph
+### Queue length graph: COBALT
 <img src="light-queue.png" width="500" height="300">
 
 
 
-### Throughput graph
+### Throughput graph: COBALT
 <img src="lightTP.png" width="500" height="300"> 
 
 
-### CoDel Queue length graph
+### Queue length graph: CoDel
 <img src="codelQ_1.png" width="500" height="300"> 
 
 
-### CoDel throughput graph
+### Throughput graph: CoDel
 <img src="lightcodel.png" width="500" height="300"> 
 
 
-### PIE Queue length graph
+### Queue length graph: PIE
 <img src="PieQ_1.png" width="500" height="300"> 
 
 
-### PIE throughput graph
+### Throughput graph: PIE
 <img src="PIE-TP.png" width="500" height="300"> 
 
