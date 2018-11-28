@@ -6,26 +6,26 @@
 
 
 ### Queue length graph: COBALT
-<img src="light-queue.png" width="500" height="300">
+<img src="cobalt_light_queue_new.png" width="500" height="300">
 
 
 
 ### Throughput graph: COBALT
-<img src="lightTP.png" width="500" height="300"> 
+<img src="cobalt_light_TP_new.png" width="500" height="300"> 
 
 
 ### Queue length graph: CoDel
-<img src="codelQ_1.png" width="500" height="300"> 
+<img src="codel-light_queue_new.png" width="500" height="300"> 
 
 
 ### Throughput graph: CoDel
-<img src="lightcodel.png" width="500" height="300"> 
+<img src="Codel_light_TP_new.png" width="500" height="300"> 
 
 
 ### Queue length graph: PIE
-<img src="PieQ_1.png" width="500" height="300"> 
+<img src="pie-light_queue_new.png" width="500" height="300"> 
 
 
 ### Throughput graph: PIE
-<img src="PIE-TP.png" width="500" height="300"> 
+<img src="pie_light_TP_new.png" width="500" height="300"> 
 
