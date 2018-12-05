@@ -26,7 +26,7 @@
 
 ### Mix Traffic
 
-<img src="Codel-Mix-count-1000.png" width="300" height="300"> <img src="codel-Mix-count-1500.png" width="300" height="300">
+<img src="codel-Mix-count-1000.png" width="300" height="300"> <img src="codel-Mix-count-1500.png" width="300" height="300">
 
 
 
