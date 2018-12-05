@@ -1,4 +1,4 @@
-#  **Drop Count Graph: 1000 & 1500 bytes**
+#  **Cobalt Drop Count Graph: 1000 & 1500 bytes**
 
 ### Light Traffic
 
