@@ -1,3 +1,5 @@
+**Description:** The Graphs for COBALT & CoDel are aligned in the left and right side respectively.
+
 ##  **COBALT & CoDel: 1000 bytes**
 
 ### Light Traffic
