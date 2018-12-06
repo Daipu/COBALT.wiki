@@ -10,7 +10,7 @@
 
 ### Light Traffic
 
-<img src="CoDel_cwnd_1000.png" width="500" height="300">
+<img src="Codel_cwnd_1000.png" width="500" height="300">
 
 
 ##  **COBALT: 1500 bytes**
@@ -22,4 +22,4 @@
 ##  **CoDel: 1500 bytes**
 
 ### Light Traffic
-<img src="CoDel_cwnd_1500.png" width="500" height="300">
+<img src="Codel_cwnd_1500.png" width="500" height="300">
