@@ -10,7 +10,7 @@
 
 ### Light Traffic
 
-<img src="CoDel_5TCP_Flow-1000.png" width="500" height="300">
+<img src="CoDel_5TCP_Flow_1000.png" width="500" height="300">
 
 
 ##  **COBALT: 1500 bytes**
