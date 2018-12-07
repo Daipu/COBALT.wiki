@@ -19,7 +19,7 @@
 
 
 ### Link Utilization graph: CoDel
-<img src="Codel_light_TP_new.png" width="500" height="300"> 
+<img src="Codel_Light_1500.png" width="500" height="300"> 
 
 
 ### Queue length graph: PIE
@@ -27,5 +27,5 @@
 
 
 ### Link Utilization graph: PIE
-<img src="pie_light_TP_new.png" width="500" height="300"> 
+<img src="Pie_Light_1500.png" width="500" height="300"> 
 
