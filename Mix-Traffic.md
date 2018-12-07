@@ -10,6 +10,6 @@
 
 
 
-### Throughput graph
-<img src="mixTP.png" width="500" height="300">
+### Link Utilization graph
+<img src="Cobalt_Mix_1500.png" width="500" height="300">
 
