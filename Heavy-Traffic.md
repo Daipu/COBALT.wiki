@@ -7,6 +7,6 @@
 <img src="heavy-queue.png" width="500" height="300">
 
 
-### Throughput graph
-<img src="heavyTP.png" width="500" height="300">
+### Link Utilization graph
+<img src="Cobalt_Heavy_1500.png" width="500" height="300">
 
