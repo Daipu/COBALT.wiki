@@ -6,3 +6,4 @@
 ### 4. [Drop-Count-Graph: Light traffic](https://github.com/Daipu/COBALT/wiki/Drop-Count-Graph)
 ### 5. [Instantaneous throughput: Light traffic](https://github.com/Daipu/COBALT/wiki/Instantaneous-throughput:-Light-Traffic)
 ### 6. [cwnd plots: Light traffic](https://github.com/Daipu/COBALT/wiki/cwnd-plots:-Light-traffic)
+### 7. [Cumulative Throughput: In-Flight Data](https://github.com/Daipu/COBALT/wiki/Cumulative-Throughput-:-In-flight-Data)
