@@ -10,15 +10,15 @@
 
 
 
-### Throughput graph: COBALT
-<img src="cobalt_light_TP_new.png" width="500" height="300"> 
+### Link Utilization graph: COBALT
+<img src="Cobalt_Light_1500.png" width="500" height="300"> 
 
 
 ### Queue length graph: CoDel
 <img src="codel-light_queue_new.png" width="500" height="300"> 
 
 
-### Throughput graph: CoDel
+### Link Utilization graph: CoDel
 <img src="Codel_light_TP_new.png" width="500" height="300"> 
 
 
@@ -26,6 +26,6 @@
 <img src="pie-light_queue_new.png" width="500" height="300"> 
 
 
-### Throughput graph: PIE
+### Link Utilization graph: PIE
 <img src="pie_light_TP_new.png" width="500" height="300"> 
 
