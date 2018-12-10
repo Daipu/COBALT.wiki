@@ -1,4 +1,4 @@
-#  **COBALT: 1500 bytes**
+#  **COBALT: Packet Size is 1500 bytes**
 
 ## Light Traffic
 ### NIC buffer size: 1 Packet
