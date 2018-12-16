@@ -72,6 +72,16 @@
 ### PIE:
 <img src="Pie_1500_100.png" width="500" height="300">
 
-### BQL Enabled
+## BQL Enabled
+### COBALT:
 
 <img src="COBALT_bql_1500.png" width="500" height="300">
+
+
+### CoDel:
+
+<img src="CoDel_bql_1500.png" width="500" height="300">
+
+
+### PIE:
+<img src="Pie_bql_1500.png" width="500" height="300">
