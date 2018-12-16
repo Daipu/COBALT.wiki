@@ -80,7 +80,7 @@
 
 ### CoDel:
 
-<img src="CoDel_bql_1500.png" width="500" height="300">
+<img src="Codel_bql_1500.png" width="500" height="300">
 
 
 ### PIE:
