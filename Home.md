@@ -9,3 +9,5 @@
 ### 7. [Cumulative Throughput: In-Flight Data](https://github.com/Daipu/COBALT/wiki/Cumulative-Throughput-:-In-flight-Data)
 ### 8. [Link Utilization Graphs with Different NetDeviceQueue size](https://github.com/Daipu/COBALT/wiki/Link-Utilization-Graphs-with-Different-NetDeviceQueue-size)
 ### 9. [End-To-End Delay Graph](https://github.com/Daipu/COBALT/wiki/End-To-End-Delay-Graphs)
+### 10. [Proactive Drop Count per time interval graphs](https://github.com/Daipu/COBALT/wiki/Proactive-Drop-Count-per-time-interval-graphs)
+### 11. [Drop Timestamp Files](https://github.com/Daipu/COBALT/wiki/Drop-Timestamp-Files)
