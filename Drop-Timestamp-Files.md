@@ -6,5 +6,5 @@
 
 &#128206;<a href="CODEL_DROP_TIMESTAMP.plotme">CoDel</a>
 
-&#128206;<a href="PIE_DROP_TIMESTAMP.Plotme">PIE</a>
+&#128206;<a href="PIE_DROP_TIMESTAMP.plotme">PIE</a>
 
