@@ -6,10 +6,10 @@
 
 
 ### Queue length graph
-<img src="mix-queue.png" width="500" height="300">
+<img src="Q_L_Mix_Cobalt_1446_BQL.png" width="500" height="300">
 
 
 
 ### Link Utilization graph
-<img src="Cobalt_Mix_1500.png" width="500" height="300">
+<img src="L_U_Mix_Cobalt_1446_BQL.png" width="500" height="300">
 
