@@ -6,26 +6,26 @@
 
 
 ### Queue length graph: COBALT
-<img src="cobalt_light_queue_new.png" width="500" height="300">
+<img src="Q_L_Light_Cobalt_1446_BQL.png" width="500" height="300">
 
 
 
 ### Link Utilization graph: COBALT
-<img src="Cobalt_Light_1500.png" width="500" height="300"> 
+<img src="L_U_Light_Cobalt_1446_BQL.png" width="500" height="300"> 
 
 
 ### Queue length graph: CoDel
-<img src="codel-light_queue_new.png" width="500" height="300"> 
+<img src="Q_L_Codel_Light_BQL_1446.png" width="500" height="300"> 
 
 
 ### Link Utilization graph: CoDel
-<img src="Codel_Light_1500.png" width="500" height="300"> 
+<img src="L_U_Light_Codel_BQL_1446.png" width="500" height="300"> 
 
 
 ### Queue length graph: PIE
-<img src="pie-light_queue_new.png" width="500" height="300"> 
+<img src="Q_L_Light_Pie_BQL_1446.png" width="500" height="300"> 
 
 
 ### Link Utilization graph: PIE
-<img src="Pie_Light_1500.png" width="500" height="300"> 
+<img src="L_U_Light_Pie_BQL_1446.png" width="500" height="300"> 
 
