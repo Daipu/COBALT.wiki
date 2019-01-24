@@ -4,9 +4,9 @@
 
 
 ### Queue length graph
-<img src="Q_L_cobalt_Heavy_1446_BQL.png" width="500" height="300">
+<img src="Cobalt_QL_Heavy.png" width="500" height="300">
 
 
 ### Link Utilization graph
-<img src="L_U_Heavy_1446_cobalt_BQL.png" width="500" height="300">
+<img src="Cobalt_LU_Heavy.png" width="500" height="300">
 
