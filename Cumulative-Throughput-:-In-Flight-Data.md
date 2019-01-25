@@ -8,4 +8,4 @@
 
 ### Light Traffic
 
-<img src="Cumulative_light_Cobalt_1500.png" width="500" height="300">
+<img src="Update_Cumulative_Plot.png" width="500" height="300">
