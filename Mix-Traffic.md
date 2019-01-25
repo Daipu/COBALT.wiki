@@ -5,11 +5,28 @@
 
 
 
-### Queue length graph
+### Queue length graph: COBALT
 <img src="Cobalt_QL_Mix.png" width="500" height="300">
 
 
 
-### Link Utilization graph
+### Link Utilization graph: COBALT
 <img src="Cobalt_LU_Mix.png" width="500" height="300">
+
+
+
+### Queue length graph: CoDel
+<img src="PlotsMixCodelqueue.png" width="500" height="300"> 
+
+
+### Link Utilization graph: CoDel
+<img src="PlotsMixCodelLinkUtilizaton.png" width="500" height="300"> 
+
+
+### Queue length graph: PIE
+<img src="PlotsMixPiequeue.png" width="500" height="300"> 
+
+
+### Link Utilization graph: PIE
+<img src="PlotsMixPieLinkUtilization.png" width="500" height="300"> 
 
