@@ -3,10 +3,26 @@
 ![](heavy.png)
 
 
-### Queue length graph
+### Queue length graph: COBALT
 <img src="Cobalt_QL_Heavy.png" width="500" height="300">
 
 
-### Link Utilization graph
+### Link Utilization graph: COBALT
 <img src="Cobalt_LU_Heavy.png" width="500" height="300">
+
+
+### Queue length graph: CoDel
+<img src="PlotsHeavyCodelqueue.png" width="500" height="300"> 
+
+
+### Link Utilization graph: CoDel
+<img src="PlotsHeavyCodelLinkUtilization.png" width="500" height="300"> 
+
+
+### Queue length graph: PIE
+<img src="PlotsHeavyPiequeue.png" width="500" height="300"> 
+
+
+### Link Utilization graph: PIE
+<img src="PlotsHeavyPieLinkUtilization.png" width="500" height="300"> 
 
