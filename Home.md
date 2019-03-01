@@ -10,8 +10,8 @@
 ### 7. [End-To-End Delay Graph](https://github.com/Daipu/COBALT/wiki/End-To-End-Delay-Graphs)
 ### 8. [Proactive Drop Count per time interval graphs](https://github.com/Daipu/COBALT/wiki/Proactive-Drop-Count-per-time-interval-graphs)
 ### 9. [Drop Timestamp Files](https://github.com/Daipu/COBALT/wiki/Drop-Timestamp-Files)
-### 10. [Plots for Light Traffic with Long Queue](https://github.com/Daipu/COBALT/wiki/Light-Traffic-with-Long-Queue-Graphs)
-### 11. [Plots for Heavy Traffic with Long Queue](https://github.com/Daipu/COBALT/wiki/Heavy-Traffic-with-Long-queue-Graph)
-### 12. [Plots for Mix Traffic with Long Queue](https://github.com/Daipu/COBALT/wiki/Mix-Traffic-with-Long-Queue-Graphs)
+### 10. [Plots for Light Traffic with Long Queue](https://github.com/Daipu/COBALT/wiki/Plots-for-Light-Traffic-with-Long-Queue)
+### 11. [Plots for Heavy Traffic with Long Queue](https://github.com/Daipu/COBALT/wiki/Plots-for-Heavy-Traffic-with-Long-queue)
+### 12. [Plots for Mix Traffic with Long Queue](https://github.com/Daipu/COBALT/wiki/Plots-for-Mix-Traffic-with-Long-Queue)
           
 
