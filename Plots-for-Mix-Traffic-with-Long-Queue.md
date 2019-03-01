@@ -42,7 +42,7 @@
 
 <img src="LongQ_PIE_queueLength_MIX.png" width="500" height="300">
 
-# **Instantaneous Throughput**
+# **Per-Flow Throughput**
 
 ### COBALT
 
