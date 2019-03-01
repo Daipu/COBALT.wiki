@@ -42,19 +42,19 @@
 
 <img src="LongQ_PIE-queue_Heavy.png" width="500" height="300">
 
-## **Per-Flow Throughput**
+## **Per-Flow Throughput (50 TCP)**
 
 ### COBALT
 
-<img src="LongQ_Cobalt_5TCP_Flow_Heavy.png" width="500" height="300">
+<img src="LQ_Coablt_Heavy_PF.png" width="500" height="300">
 
 ### CoDel
 
-<img src="LongQ_CoDel_5TCP_Flow_Heavy.png" width="500" height="300">
+<img src="LQ_CoDel_Heavy_PF.png" width="500" height="300">
 
 ### PIE
 
-<img src="LongQ_Pie_50TCP_Flow_Heavy.png" width="500" height="300">
+<img src="LQ_Pie_Heavy_PF.png" width="500" height="300">
 
 ### Drop Timestamp File
 
